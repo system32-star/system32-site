@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System32 - Otimização Profissional</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#020617;color:white;font-family:Inter,Arial}
+
+header{
+background:radial-gradient(circle at top,#2563eb,#020617);
+padding:80px 20px;
+text-align:center
+}
+
+.logo{
+font-family:Orbitron,Arial;
+font-size:48px;
+letter-spacing:2px;
+margin-bottom:10px
+}
+
+.subtitle{
+color:#94a3b8;
+font-size:18px
+}
+
+.cta{
+margin-top:30px
+}
+
+.btn{
+background:#22c55e;
+padding:14px 26px;
+text-decoration:none;
+color:black;
+font-weight:700;
+border-radius:10px;
+display:inline-block;
+transition:.2s
+}
+
+.btn:hover{transform:scale(1.05)}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:60px 20px
+}
+
+.section-title{
+text-align:center;
+font-size:34px;
+margin-bottom:40px;
+font-family:Orbitron
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:20px
+}
+
+.card{
+background:#0f172a;
+padding:30px;
+border-radius:16px;
+transition:.25s
+}
+
+.card:hover{
+transform:translateY(-6px);
+background:#111827
+}
+
+.price-box{
+text-align:center;
+background:#0f172a;
+padding:40px;
+border-radius:16px
+}
+
+.price{
+font-size:48px;
+color:#22c55e;
+font-weight:700
+}
+
+.feedback{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px
+}
+
+.review{
+background:#0f172a;
+padding:25px;
+border-radius:14px
+}
+
+.review strong{color:#22c55e}
+
+.socials{
+text-align:center
+}
+
+.social-btn{
+display:inline-block;
+margin:10px;
+padding:14px 24px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600
+}
+
+.discord{background:#5865F2}
+.tiktok{background:#111}
+
+footer{
+margin-top:60px;
+padding:30px;
+text-align:center;
+color:#64748b;
+font-size:14px
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">SYSTEM32</div>
+<p class="subtitle">Otimização Profissional • Mais FPS • Menos Input Lag</p>
+
+<div class="cta">
+<a class="btn" href="#contato">Entrar no Discord</a>
+</div>
+</header>
+
+<section class="container">
+<h2 class="section-title">O que fazemos no seu PC</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🚀 Aumento de FPS</h3>
+<p>Melhoramos o desempenho do Windows e dos jogos para ganhar mais FPS mesmo em computadores fracos.</p>
+</div>
+
+<div class="card">
+<h3>⚡ Redução de Input Lag</h3>
+<p>Configurações avançadas usadas por players competitivos para resposta mais rápida no jogo.</p>
+</div>
+
+<div class="card">
+<h3>🛠️ Remoção de Micro Travadas</h3>
+<p>Correção de stutter, gargalos e processos que causam travamentos.</p>
+</div>
+
+<div class="card">
+<h3>💻 Otimização Completa</h3>
+<p>Limpeza profunda, ajustes de sistema, drivers e configurações profissionais.</p>
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Preço do Serviço</h2>
+
+<div class="price-box">
+<div class="price">R$35</div>
+<p>Pagamento simples e otimização rápida. Ideal para quem quer mais desempenho nos jogos.</p>
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Feedback de Clientes</h2>
+
+<div class="feedback">
+
+<div class="review">
+<p>"Meu FPS aumentou muito e parou as travadas."</p>
+<strong>Cliente satisfeito</strong>
+</div>
+
+<div class="review">
+<p>"Serviço rápido e meu PC ficou muito mais leve."</p>
+<strong>Cliente satisfeito</strong>
+</div>
+
+<div class="review">
+<p>"Input lag praticamente sumiu depois da otimização."</p>
+<strong>Cliente satisfeito</strong>
+</div>
+
+</div>
+</section>
+
+<section class="container" id="contato">
+<h2 class="section-title">Contato</h2>
+
+<div class="socials">
+
+<a class="social-btn discord" href="https://discord.gg/jTRffWP3n8" target="_blank">Entrar no Discord</a>
+
+<a class="social-btn tiktok" href="https://www.tiktok.com/@system32opti" target="_blank">TikTok</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 System32 - Otimização Profissional
+</footer>
+
+</body>
+</html>
